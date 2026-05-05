@@ -134,8 +134,6 @@ Alternatively, set `CHECKPOINT_PATH` in Space secrets to point at a different fi
 
 ## Citation
 
-If you use RETFound-Green, please cite the original paper:
-
 ```bibtex
 @article{zhou2023foundation,
   title={A foundation model for generalizable disease detection from retinal images},
