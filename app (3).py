@@ -17,7 +17,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 from PIL import Image
-
+from huggingface_hub import hf_hub_download
 warnings.filterwarnings("ignore")
 
 from preprocess import preprocess_pil, preprocess_for_model
@@ -35,12 +35,14 @@ GRADE_COLORS = ["#2ECC71", "#F1C40F", "#E67E22", "#E74C3C", "#8E44AD"]
 # ── Load model once ────────────────────────────────────────────────────
 print(f"[app] Loading model on {DEVICE} …")
 
-model = GreenRegressor(
-    checkpoint_path=CHECKPOINT_PATH if os.path.exists(CHECKPOINT_PATH) else None
+CHECKPOINT_PATH = hf_hub_download(
+    repo_id="Siriusspec/retfound-greenaptos",
+    filename="vit_green_best (2).pth"
 )
+
+model = GreenRegressor(checkpoint_path=CHECKPOINT_PATH)
 model = model.to(DEVICE)
 model.eval()
-
 gradcam = ViTGradCAM(model)
 print("[app] Model ready.")
 
