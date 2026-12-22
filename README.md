@@ -1,6 +1,5 @@
 ---
 title: Diabetic Retinopathy Detection
-emoji: 🔬
 colorFrom: indigo
 colorTo: purple
 sdk: gradio
@@ -17,7 +16,7 @@ tags:
   - gradcam
 ---
 
-# 🔬 Diabetic Retinopathy Detection — RETFound-Green ViT
+# Diabetic Retinopathy Detection — RETFound-Green ViT
 
 > **Clinical Disclaimer:** This is a research prototype, **not** a certified medical device. Never use it as a substitute for a qualified ophthalmologist.
 
